@@ -1,0 +1,7 @@
+name: ara6109
+version: 1.0.0
+description: ARA 6109 Curator Beach & Summer leisure agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
